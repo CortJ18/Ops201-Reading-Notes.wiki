@@ -2,7 +2,7 @@ This is important in regards to learning about dev tools because this is a vital
 
 
 1. What is the primary function of a shell in a computer’s operating system?
-    * The primary function of the shell is to help humans interact directly with the hardware of the computer.
+    * The primary function of the shell is to help humans interact directly with the OS of the computer.
 
 1. How does Bash locate and execute commands on a Linux or Unix system?
     * When you type in a command Bash looks through the system directories and if it finds it then executes the command because most 
