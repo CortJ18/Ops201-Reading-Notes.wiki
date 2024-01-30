@@ -5,9 +5,8 @@ This is relevant to what we are learning because it helps with ease of use, effi
     * It stores registry settings for the system and some applications use it as well. 
 
 1. What are the two types of registry settings stored for each Windows user account?
-    * Software
-    * Microsoft
-
+    * HKEY_USERS
+    * HKEY_CURRENT_USER
 1. What are “registry hacks” and why might someone want to use them?
     * Registry hacks are edits we can make to the registry to change settings, increase efficiency, and decrease bloat.
 
